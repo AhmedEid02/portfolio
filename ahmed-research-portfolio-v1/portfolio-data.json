@@ -1,0 +1,21 @@
+{
+  "name": "Ahmed Hussein Ismail",
+  "location": "Hargeisa, Somaliland",
+  "headline": "Agro-Meteorologist | Climate Intelligence & Risk Analytics | GIS & Remote Sensing",
+  "affiliation": "Affiliated Researcher, University of Hargeisa",
+  "orcid": "0009-0001-4542-7150",
+  "github": "AhmedEid02",
+  "linkedin": "ahmedhusseinismail",
+  "featured_publication": {
+    "title": "Three decade rainfall and temperature variability and climate information services shaping smallholder resilience in semi arid Somaliland",
+    "journal": "Discover Sustainability",
+    "published": "2026-07-21",
+    "doi": "10.1007/s43621-026-04115-7",
+    "role": "First author"
+  },
+  "featured_project": {
+    "name": "Adaptive Action Intelligence (AAI)",
+    "live": "https://project-aai.vercel.app",
+    "repo": "https://github.com/AhmedEid02/project-aai"
+  }
+}
