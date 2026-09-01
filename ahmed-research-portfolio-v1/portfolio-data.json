@@ -1,21 +1,173 @@
 {
-  "name": "Ahmed Hussein Ismail",
-  "location": "Hargeisa, Somaliland",
-  "headline": "Agro-Meteorologist | Climate Intelligence & Risk Analytics | GIS & Remote Sensing",
-  "affiliation": "Affiliated Researcher, University of Hargeisa",
-  "orcid": "0009-0001-4542-7150",
-  "github": "AhmedEid02",
-  "linkedin": "ahmedhusseinismail",
-  "featured_publication": {
-    "title": "Three decade rainfall and temperature variability and climate information services shaping smallholder resilience in semi arid Somaliland",
-    "journal": "Discover Sustainability",
-    "published": "2026-07-21",
-    "doi": "10.1007/s43621-026-04115-7",
-    "role": "First author"
+  "profile": {
+    "name": "Ahmed Hussein Ismail",
+    "role": "Affiliated Researcher",
+    "affiliation": "University of Hargeisa",
+    "location": "Hargeisa, Somaliland, Somalia",
+    "headline": "Agro-Meteorologist · Geospatial & Climate Researcher",
+    "emails": [
+      {
+        "label": "Primary email",
+        "value": "eid.hussein02@gmail.com"
+      },
+      {
+        "label": "Academic email",
+        "value": "ahmed.hussein@haramaya.edu.et"
+      }
+    ],
+    "orcid": "0009-0001-4542-7150",
+    "github": "AhmedEid02",
+    "linkedin": "ahmedhusseinismail"
   },
-  "featured_project": {
-    "name": "Adaptive Action Intelligence (AAI)",
-    "live": "https://project-aai.vercel.app",
-    "repo": "https://github.com/AhmedEid02/project-aai"
+  "education": [
+    {
+      "period": "Jan 2023 – Jun 2025",
+      "degree": "MSc · Agro-Meteorology & Natural Risk Management",
+      "institution": "Haramaya University · Ethiopia"
+    },
+    {
+      "period": "Nov 2018 – Aug 2022",
+      "degree": "BSc · Agriculture",
+      "institution": "University of Hargeisa · Somaliland"
+    }
+  ],
+  "publications": [
+    {
+      "status": "published",
+      "status_label": "Published · 21 Jul 2026",
+      "title": "Three decade rainfall and temperature variability and climate information services shaping smallholder resilience in semi arid Somaliland",
+      "journal": "Discover Sustainability",
+      "publisher": "Springer Nature",
+      "authors": "Ahmed Hussein Ismail · Mengistu Mengesha Maja · Abdisa Alemu Tolossa",
+      "summary": "A mixed-methods study linking three decades of climate variability with household evidence on Climate Information Services and smallholder resilience in Gabiley District.",
+      "doi": "10.1007/s43621-026-04115-7",
+      "url": "https://doi.org/10.1007/s43621-026-04115-7"
+    },
+    {
+      "status": "review",
+      "status_label": "Under peer review",
+      "title": "Vegetation Dynamics in Somaliland Drylands During the MODIS Era: Seasonal Rainfall Associations, Warming Signals, and Spatial NDVI Trends, 2000 to 2022",
+      "journal": "Discover Geoscience",
+      "summary": "Long-term Earth-observation research examining seasonal rainfall associations, warming signals and spatial vegetation trends across Somaliland drylands."
+    },
+    {
+      "status": "review",
+      "status_label": "Under peer review",
+      "title": "Gendered Agricultural Roles, Crop Choice, and Food Security Outcomes in Somalia: Evidence from SIHBS 2022",
+      "journal": "Food Security",
+      "summary": "National household-survey research examining gendered agricultural roles, crop choice and food-security outcomes in Somalia."
+    },
+    {
+      "status": "review",
+      "status_label": "Under peer review",
+      "title": "Beyond Shock Exposure: Food Insecurity, Erosive Coping and Protection Gaps in Somalia: Evidence from SIHBS 2022",
+      "journal": "Discover Sustainability",
+      "summary": "Survey-based analysis of shocks, erosive coping, food insecurity and social-protection gaps using SIHBS 2022."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Adaptive Action Intelligence (AAI)",
+      "status": "Functional prototype · 2026",
+      "type": "Climate decision intelligence",
+      "summary": "An explainable decision-support prototype translating climate and livelihood signals into transparent risk assessments, priority actions, accountable actors and audience-specific briefs.",
+      "live": "https://project-aai.vercel.app",
+      "repo": "https://github.com/AhmedEid02/project-aai",
+      "event": "IGAD / ICPAC Hackathon 2026"
+    },
+    {
+      "name": "Community-Centered Climate Resilience Initiative (C3RI)",
+      "status": "Active initiative",
+      "type": "Climate services · last-mile communication",
+      "summary": "Localized climate information and early-warning communication through community co-design, radio, WhatsApp and youth climate messengers."
+    },
+    {
+      "name": "Geed-Deeble NDVI Ecosystem Analysis",
+      "status": "Completed · open-source research",
+      "type": "Earth observation",
+      "summary": "A reproducible vegetation and ecosystem-monitoring workflow using geospatial and Earth-observation methods.",
+      "repo": "https://github.com/AhmedEid02/geed-deeble-ndvi-ecosystem-analysis"
+    },
+    {
+      "name": "Climate Risk & Extremes Analysis",
+      "status": "Completed · reproducible workflow",
+      "type": "Climate analytics",
+      "summary": "A reproducible workflow for climate-risk and extreme-weather diagnostics.",
+      "repo": "https://github.com/AhmedEid02/climate-risk-and-extremes-analysis-"
+    },
+    {
+      "name": "Somaliland Meteorological Drought Ranking",
+      "status": "Completed · analytical project",
+      "type": "Drought monitoring",
+      "summary": "A reproducible meteorological drought assessment and ranking workflow for Somaliland.",
+      "repo": "https://github.com/AhmedEid02/Somaliland-Meteorological-Drought-Ranking"
+    },
+    {
+      "name": "Weather-Satellite Image AI Research",
+      "status": "Developing research",
+      "type": "AI · environmental imagery",
+      "summary": "Developing work in image representation, segmentation and machine-learning methods for weather and environmental imagery."
+    },
+    {
+      "name": "AgroScout-Fusion",
+      "status": "Developing proof of concept",
+      "type": "AI for agriculture",
+      "summary": "A crop-stage- and weather-informed concept for multimodal crop-stress mapping and uncertainty-guided field scouting."
+    },
+    {
+      "name": "Biyo-Dhowr",
+      "status": "Proposed concept",
+      "type": "Water · drylands · community resilience",
+      "summary": "A youth-led concept connecting rainwater harvesting, ecosystem restoration, local knowledge and community monitoring for drought and flood resilience."
+    }
+  ],
+  "skills": {
+    "Scientific Computing & Data Analysis": [
+      "Python",
+      "R",
+      "pandas",
+      "NumPy",
+      "xarray",
+      "NetCDF",
+      "SPSS",
+      "Statistical modelling",
+      "Reproducible Git workflows"
+    ],
+    "GIS & Earth Observation": [
+      "Google Earth Engine",
+      "QGIS",
+      "ArcGIS",
+      "Remote sensing",
+      "Spatial analysis",
+      "MODIS",
+      "Landsat",
+      "Sentinel",
+      "ERA5 / ERA5-Land",
+      "CHIRPS"
+    ],
+    "Climate & Agro-Meteorological Analysis": [
+      "Climate variability",
+      "Drought analysis",
+      "Extreme-event assessment",
+      "Crop–climate analysis",
+      "Climate services",
+      "Seasonal diagnostics"
+    ],
+    "Quantitative Research Methods": [
+      "Time-series analysis",
+      "Mann–Kendall",
+      "Sen’s slope",
+      "PCA",
+      "Logistic regression",
+      "Multivariate analysis",
+      "Survey analytics"
+    ],
+    "AI & Data-Driven Environmental Research": [
+      "Machine learning",
+      "Image segmentation",
+      "Self-supervised learning",
+      "Multimodal environmental data",
+      "GeoAI"
+    ]
   }
 }

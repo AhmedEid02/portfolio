@@ -1,48 +1,50 @@
-# Ahmed Hussein Ismail — Research Portfolio V1
+# Ahmed Hussein Ismail — Research Portfolio V2.1
 
-A dependency-free first prototype for a professional academic/research portfolio.
+Production-ready static research portfolio for GitHub + Vercel.
 
-## Design direction
+## V2.1 principles
 
-The site is intentionally **research-first**, not a generic developer portfolio. The hierarchy is:
+- One authoritative public portfolio.
+- General research identity; no professor names in public navigation.
+- Two research pathways:
+  - `/research/ai-agriculture/`
+  - `/research/ai-weather-water/`
+- Explicit maturity labels for completed, active, developing and proposed work.
+- One published article and three manuscripts under peer review.
+- Personal email is primary; Haramaya email is secondary/academic.
+- `portfolio-data.json` is the structured source of truth for profile, publications, projects, education and technical capabilities.
 
-1. Research identity
-2. Published evidence
-3. Flagship applied projects
-4. Open-source research/code
-5. Experience and education
-6. Technical methods
-7. Current and future research direction
-8. Contact
 
-## Files
+## V2.1 presentation layer
 
-- `index.html` — website content and semantic structure
-- `styles.css` — responsive visual system
-- `script.js` — theme toggle, mobile navigation, scroll reveal, active navigation
+- Added a curated **Selected Evidence** section using real portfolio signals rather than decorative or fabricated charts.
+- Added explicit proof sections to both doctoral research pathways.
+- Made the AAI attribution to **IGAD / ICPAC Hackathon 2026** explicit.
+- Preserved the dark/light research-first visual system and dependency-free static deployment.
 
-## Preview locally
+## Structure
 
-Open `index.html` directly in a browser, or run:
-
-```bash
-python -m http.server 8080
+```text
+/
+├── index.html
+├── styles.css
+├── script.js
+├── portfolio-data.json
+└── research/
+    ├── ai-agriculture/
+    │   └── index.html
+    └── ai-weather-water/
+        └── index.html
 ```
 
-Then visit `http://localhost:8080`.
+## Deploy
 
-## V2 recommended upgrades
+Deploy the repository root or this folder as a static site on Vercel. No build command is required.
 
-- Convert to Next.js + TypeScript + Tailwind for production
-- Add a professional portrait once selected
-- Add downloadable CV
-- Add individual publication/project detail pages
-- Add publication metadata from a structured data file
-- Add project screenshots and selected maps/figures
-- Add analytics and SEO metadata
-- Deploy to Vercel under a personal domain
-- Connect the final production repository to the correct GitHub account
+## Source-of-truth updates
 
-## Important identity note
+For publication status, project maturity, skills or contact details, update `portfolio-data.json` first. The homepage uses this file to render publications, projects, skills and contact links when served over HTTP/HTTPS. Static fallback content remains in the HTML for resilience and SEO.
 
-The portfolio currently uses `github.com/AhmedEid02`, which is the public research/code profile referenced across Ahmed's professional materials. The GitHub account connected to ChatGPT during this build appears to be a different account, so no repository writes were performed.
+## Accuracy rule
+
+Do not relabel proposed doctoral directions or developing proofs of concept as completed research.
